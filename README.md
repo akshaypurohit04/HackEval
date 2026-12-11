@@ -232,7 +232,7 @@ Designed the domain-specific evaluator framework with 76 detection patterns acro
 - System Architecture
 - API Design
 
-</td>
+     </td>
 </tr>
-</table>
-
+   </table>
+      
