@@ -215,7 +215,7 @@ Developed the complete AI-powered interview system with Whisper speech recogniti
 - Interview Room UI
 - Audio Waveform Visualization
 
-</td>
+     </td>
 <td align="center" width="25%">
 
 ### Nischay Joshi
